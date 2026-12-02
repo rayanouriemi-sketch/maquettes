@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Willems Traiteur · Maquette</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../base.css">
+<style>
+:root{--bg:#fbf7f1;--ink:#2b1d14;--accent:#a4442a;--line:#eadfd1;--display:'Fraunces',serif;--card:#fff}
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(180deg,rgba(30,15,8,.15),rgba(30,15,8,.85)),url(DSC_0214.jpg) center/cover}
+.hero .wrap{padding-bottom:88px}
+.hero h1{max-width:820px;font-style:italic;font-weight:500}
+.hero p{font-size:20px;max-width:560px;margin:22px 0 34px;opacity:.92}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.since{display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 14px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:22px}
+.fetes{background:var(--ink);color:#f6ead9}
+.fetes .grid{align-items:center}
+.fetes .card{background:#3a2a1f;border-color:#4b3829;color:#f6ead9}
+.fetes .card h3{color:#f0b58f}
+.offer .card{transition:transform .2s}.offer .card:hover{transform:translateY(-4px)}
+.num{font-family:var(--display);font-size:54px;color:var(--accent);line-height:1}
+.story img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.eco{background:#eef2e6;border-radius:18px;padding:22px 26px;display:flex;gap:14px;align-items:center;margin-top:28px;font-weight:500}
+.cta{background:var(--accent);color:#fff;text-align:center}
+.cta .btn{background:#fff;color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration réalisée par Rayan Ouriemi, développeur web · <a href="https://rayanouriemi.fr">rayanouriemi.fr</a></div>
+<nav class="top"><div class="wrap"><a class="logo" href="#">Willems Traiteur</a>
+<ul><li><a href="#entreprises">Entreprises</a></li><li><a href="#particuliers">Particuliers</a></li><li><a href="#maison">La maison</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn" href="tel:0160030041">01 60 03 00 41</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="since">Maison de qualité depuis 1968</span>
+<h1>Et si le goût avait un nom…</h1>
+<p>Plateaux repas, cocktails, buffets et repas de fête préparés chaque jour avec des produits frais, livrés 6 jours sur 7.</p>
+<div class="btns"><a class="btn" href="#contact">Demander un devis</a><a class="btn ghost" href="#fetes">Carte des Fêtes 2026</a></div>
+</div></header>
+
+<section class="fetes" id="fetes"><div class="wrap grid g2">
+<div><p class="eyebrow" style="color:#f0b58f">Carte des Fêtes 2026</p><h2>Les fêtes approchent, place à la gourmandise</h2>
+<p class="lead">Un menu spécialement imaginé pour ravir vos papilles et celles de vos convives. Des mets savoureux, des produits de qualité et une cuisine préparée avec passion pour faire de vos repas de fête de délicieux moments de partage.</p></div>
+<div class="grid">
+<div class="card"><h3>Vente foie gras & saumon fumé</h3><p>Nos incontournables de fin d'année, préparés maison.</p></div>
+<div class="card"><h3>Plateaux et buffets festifs</h3><p>Laissez-nous régaler vos invités et profitez pleinement de ces instants précieux.</p></div>
+</div></div></section>
+
+<section class="offer" id="entreprises"><div class="wrap">
+<p class="eyebrow">Carte Entreprises 2026-2027</p><h2>Pour vos équipes et vos événements</h2>
+<p class="lead">De nouveaux plateaux repas, cocktails, buffets et petits déjeuners livrés dans votre entreprise. Nous intervenons aussi lors de vos salons, présentations, séminaires et repas de chantier.</p>
+<div class="grid g4" style="margin-top:44px">
+<div class="card"><h3>Plateaux repas</h3><p>Livrés au bureau, 6 jours sur 7.</p></div>
+<div class="card"><h3>Cocktails</h3><p>Pour vos réceptions et inaugurations.</p></div>
+<div class="card"><h3>Buffets</h3><p>Salons, séminaires, repas de chantier.</p></div>
+<div class="card"><h3>Petits déjeuners</h3><p>Pour bien démarrer vos réunions.</p></div>
+</div></div></section>
+
+<section id="particuliers" style="padding-top:0"><div class="wrap grid g2" style="align-items:center">
+<div><p class="eyebrow">Particuliers</p><h2>Mariages, baptêmes et toutes vos fêtes</h2><p class="lead">Notre service commercial vous conseille et établit un devis personnalisé pour chacun de vos événements privés.</p>
+<div class="eco">🌿 Soucieux de l'environnement, tous nos packagings sont biodégradables.</div></div>
+<img src="Sans-titre.jpg" alt="" style="border-radius:18px;aspect-ratio:4/3;object-fit:cover" onerror="this.style.display='none'">
+</div></section>
+
+<section class="story" id="maison" style="background:#fff"><div class="wrap">
+<div class="grid g3" style="margin-bottom:56px">
+<div><div class="num">1968</div><p>Bernard Willems fonde Willems Traiteur.</p></div>
+<div><div class="num">2005</div><p>Des locaux modernes et fonctionnels, aux dernières normes sanitaires.</p></div>
+<div><div class="num">2007</div><p>Christophe Neujean, cuisinier et maître d'hôtel, reprend la maison.</p></div>
+</div>
+<div class="grid g2" style="align-items:center">
+<img src="Locaux.jpg" alt="Les locaux Willems Traiteur">
+<div><p class="eyebrow">L'équipe</p><h2>Une maison familiale, des artisans passionnés</h2><p class="lead">Pâtissiers, charcutiers et cuisiniers travaillent tous les jours des produits frais, dans le respect de l'art. Qualité, ponctualité et sérieux, comme au premier jour.</p></div>
+</div></div></section>
+
+<section class="cta" id="contact"><div class="wrap">
+<h2>Un événement à préparer ?</h2><p class="lead" style="margin:0 auto 32px">Notre service commercial vous répond et vous conseille.</p>
+<a class="btn" href="tel:0160030041">Appeler le 01 60 03 00 41</a>
+</div></section>
+
+<footer><div class="wrap"><div><strong>Willems Traiteur</strong><br>Saint-Mard (77)</div><div>01 60 03 00 41<br>willems.traiteur@wanadoo.fr</div></div></footer>
+</body></html>
